@@ -1,0 +1,37 @@
+.feature-title {
+  color: rgb(6, 18, 187);
+}
+
+.feature-card {
+  cursor: pointer;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  background-color: white;
+}
+
+.course-card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px rgb(99, 80, 80);
+  cursor: pointer;
+}
+
+.event-card:hover img {
+  transform: scale(1.15);
+  cursor: pointer;
+}
+
+
+.register
+{
+  font-size: 20px;
+}
+
+.client:hover
+{
+  transform: translateY(-15px);
+  cursor: pointer;
+}
+
